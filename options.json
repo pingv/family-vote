@@ -2,7 +2,8 @@
   "title": "Family Get-Together Plan",
   "subtitle": "Rate every option from 1 (not interested) to 5 (love it!)",
   "options": [
-    { "id": "movie", "name": "Avengers: Doomsday Movie", "detail": "1 day", "emoji": "🎬" },
+    { "id": "movie", "name": "Avengers: Doomsday Movie", "detail": "4 hours", "emoji": "🎬" },
+    { "id": "beach", "name": "Beach: Santa Monica, Venice, Malibu", "detail": "6 hours", "emoji": "~~~" },
     { "id": "frazier", "name": "Frazier Park - Snow", "detail": "1 day", "emoji": "❄️" },
     { "id": "vegas", "name": "Las Vegas", "detail": "2 days", "emoji": "🎰" },
     { "id": "disney", "name": "Disneyland (LA)", "detail": "1 day", "emoji": "🏰" },
