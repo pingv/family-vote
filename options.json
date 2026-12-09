@@ -1,0 +1,11 @@
+{
+  "title": "Family Get-Together Plan",
+  "subtitle": "Rate every option from 1 (not interested) to 5 (love it!)",
+  "options": [
+    { "id": "vegas", "name": "Las Vegas", "detail": "2 days", "emoji": "🎰" },
+    { "id": "disney", "name": "Disneyland (LA)", "detail": "1 day", "emoji": "🏰" },
+    { "id": "sdzoo", "name": "San Diego Zoo", "detail": "1 day", "emoji": "🦁" },
+    { "id": "catalina", "name": "Catalina Island", "detail": "1 day", "emoji": "🏝️" },
+    { "id": "paragliding", "name": "Paragliding", "detail": "Half day", "emoji": "🪂" }
+  ]
+}

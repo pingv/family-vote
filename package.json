@@ -1,0 +1,16 @@
+{
+  "name": "family-vote",
+  "version": "1.0.0",
+  "description": "Simple family voting app: one vote per person, rate each option 1-5 stars",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "pg": "^8.13.1"
+  }
+}

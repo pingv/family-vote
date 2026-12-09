@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: family-vote
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: family-vote-db
+          property: connectionString
+      - key: ADMIN_KEY
+        generateValue: true
+
+databases:
+  - name: family-vote-db
+    plan: free
